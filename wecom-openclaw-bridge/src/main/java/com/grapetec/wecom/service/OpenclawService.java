@@ -69,19 +69,3 @@ public class OpenclawService {
         }
     }
 }
-    
-    public void sendToWecom(String userId, String content) {
-        try {
-            WxCpMessage message = WxCpMessage.TEXT()
-                .agentId(agentId)
-                .toUser(userId)
-                .content(content)
-                .build();
-            wxCpService.getMessageService().send(message);
-        } catch (Exception e) {
-            log.error("发送企业微信消息失败: userId={}", userId, e);
-        }
-    }
-    
-    private record ChatRequest(String sessionId, String message) {}
-}

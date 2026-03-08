@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+wecom:
+  corp-id: ${WECOM_CORP_ID}
+  agent-id: ${WECOM_AGENT_ID}
+  secret: ${WECOM_SECRET}
+  token: ${WECOM_TOKEN}
+  aes-key: ${WECOM_AES_KEY}
+
+openclaw:
+  gateway-url: ${OPENCLAW_GATEWAY_URL:http://localhost:18789}
+  api-key: ${OPENCLAW_API_KEY}
+  agent-id: ${OPENCLAW_AGENT_ID:main}
